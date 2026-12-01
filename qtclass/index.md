@@ -24,8 +24,3 @@ AI 编程班（qtclass）的推销能力建训练。核心判断先行：
 ## 下一步
 
 把「十分钟演示」的固定流程写出来（问什么、指哪个案例、停在哪），作为所有训练的教材。
-
-## 关联
-
-- 信心评估：report/qtclass/index.md
-- 营销档案：profile/quanttide-tech/qtclass/index.md（quanttide-profile-of-market-management）
