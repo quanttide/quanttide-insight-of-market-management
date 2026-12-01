@@ -10,6 +10,10 @@
 
 ## [Unreleased]
 
+### 移出
+
+- `default/marketing-activity.md`（营销活动观）按工作论文体裁迁至 quanttide-essay-of-market-management 的 `activity/` 文件夹，源侧不留副本
+
 ### 新增
 
 - 新增 `default/marketing-activity.md`：营销活动观——营销是产品运行的记录而非推广层（素材长出来、活动无起止、营销与产品是一件事）
